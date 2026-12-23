@@ -1,2 +1,2 @@
-# lilalchemist29-maks-relay-tester-releases
+# maks-relay-tester-releases
 Relay Tester FW Releases
